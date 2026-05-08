@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab4</string>
+    <string name="initial_counter_value">0</string>
+    <string name="button_click_text">Нажми меня</string>
+    <string name="button_counter_text">Изменить стиль</string>
+    <string name="image_description">Картинка для подсчета нажатий</string>
+</resources>
